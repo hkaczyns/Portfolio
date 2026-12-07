@@ -1,0 +1,737 @@
+========================================
+  KRYSZTALOWA KULA
+  PARP 26L. Maciej Boguslawski, Hubert Kaczynski, Bartosz Zelazko
+  (wersja Smalltalk)
+========================================
+
+========================================
+   K R Y S Z T A L O W A   K U L A
+   ===============================
+========================================
+
+Nazywasz sie Reginald, jestes profesjonalnym wlamywaczem i zlodziejem.
+Akurat tej ciemnej nocy znajdujesz sie w sercu miasta Averheim.
+Tutaj wlasnie miesci sie siedziba ksiecia elektora Mariusza Leitdorfa,
+z ktorym zwiazane jest twoje najnowsze zlecenie.
+
+Masz za zadanie znalezc drogocenny przedmiot, a nastepnie wyniesc go
+z zamku ksiecia niezauwazony. Rozchodzi sie o krysztalowa kule -
+blyszczaca sfere mniej wiecej wielkosci zacisnietej piesci.
+Ksiaze trzyma ja blisko siebie w czesci zamku zarezerwowanej
+dla jego prywatnych kwater.
+
+Wlamujesz sie w srodku nocy, kiedy wiekszosc sluzby i mieszkancow
+powinna spac. Niedlugo jednak zapieje pierwszy kogut i misja
+skonczy sie niepowodzeniem. Spiesz sie, a czeka cie sowita nagroda.
+
+Powodzenia...
+
+========================================
+Twoj ekwipunek:
+  - Lom
+  - Sztylet
+  - Bomba dymna (jednorazowa)
+  - Swieczka
+========================================
+
+========================================
+INSTRUKCJE GRY - KRYSZTALOWA KULA
+========================================
+
+PODSTAWOWE KOMENDY:
+  rozejrzyj           - Rozejrzyj sie w pomieszczeniu
+  przeszukaj          - Przeszukaj pomieszczenie
+  ekwipunek           - Pokaz zawartosc ekwipunku
+  czas                - Sprawdz pozostaly czas
+  instrukcje          - Wyswietl te instrukcje
+  restart             - Rozpocznij gre od nowa
+  quit                - Zakoncz program
+
+PORUSZANIE SIE:
+  idz <pokoj>         - Przejdz do sasiedniego pokoju (np. 'idz kuchnia')
+                        Mozesz tez wpisac sama nazwe pokoju (np. 'kuchnia')
+
+PRZEDMIOTY:
+  uzyj <przedmiot>    - Uzyj przedmiotu z ekwipunku (0 min)
+                        np. 'uzyj sztylet'
+
+AKCJE DODATKOWE:
+  Rozne akcje dostepne w poszczegolnych pokojach.
+  Uzyj 'rozejrzyj' aby zobaczyc dostepne opcje.
+
+DIALOG:
+  odpowiedz <numer>   - Odpowiedz w aktywnym dialogu
+                        (lub po prostu wpisz numer, np. '2')
+
+UWAGA: Kazde przejscie i przeszukanie kosztuje czas!
+Przedmioty uzywane sa za darmo czasowo. Masz okolo 2 godzin.
+========================================
+
+========================================
+=== SZCZYT WIEZY ===
+========================================
+Pokoj oswietlony jedynie przez swiatlo ksiezyca wdzierajace sie przez okno,
+z ktorego skorzystales. Pelen zakurzonych rupieci i antykow.
+
+Przejscia:
+  idz srodek_wiezy.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  wyjdz_oknem.        - Wyjdz oknem (opusc zamek)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> przeszukaj.
+
+Przeszukujac pokoj, znajdujesz wielki zdobiony herb ksiecia z namalowanym
+zlota farba sloncem pelnym gniewu. Ciekawe...
+
+** UWAGA: Przeszukiwanie pokoju generuje halas! Badz ostrozny! **
+> idz srodek_wiezy.
+
+========================================
+=== SRODEK WIEZY ===
+========================================
+Ciemny pokoj, pelny nieuzywanych juz mebli. Kazdy element wyglada
+jakby byl wart fortune, a jednak marnuje sie w tej ciemnej sali.
+Jest zbyt ciemno, zeby cokolwiek dokladnie obejrzec.
+
+Przejscia:
+  idz parter_wiezy.  (3 min)
+  idz szczyt_wiezy.  (3 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> ekwipunek.
+=== EKWIPUNEK ===
+<wpisz nazwe przedmiotu w <> by uzyc>"Global garbage collection... done"
+
+  - Lom <lom>
+  - Sztylet <sztylet>
+  - Bomba dymna (jednorazowa) <bomba_dymna>
+  - Swieczka <swieczka>
+=================
+> uzyj swieczka
+Zapalasz swieczke. Pomieszczenie rozswietla sie cieplym blaskiem.
+Teraz mozesz dokladnie obejrzec to, co sie tu znajduje.
+> rozejrzyj.
+
+========================================
+=== SRODEK WIEZY ===
+========================================
+Ciemny pokoj, teraz rozswietlony plomieniem twojej swieczki.
+Widzisz pelno nieuzywanych juz mebli. Kazdy element wyglada
+jakby byl wart fortune, a jednak marnuje sie w tej sali.
+
+Przejscia:
+  idz parter_wiezy.  (3 min)
+  idz szczyt_wiezy.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> przeszukaj
+
+Przy swietle swieczki dostrzegasz przysypana meblami zapadnie w podlodze!
+Wyglada na to, ze prowadzi na dol. Wymaga odgruzowania.
+
+** UWAGA: Przeszukiwanie generuje halas! Na szczescie tutaj nikogo nie ma. **
+> rozejrzyj
+
+========================================
+=== SRODEK WIEZY ===
+========================================
+Ciemny pokoj, teraz rozswietlony plomieniem twojej swieczki.
+Widzisz pelno nieuzywanych juz mebli. Kazdy element wyglada
+jakby byl wart fortune, a jednak marnuje sie w tej sali.
+Na podlodze widzisz przysypana meblami zapadnie. Wymaga odgruzowania.
+
+Przejscia:
+  idz parter_wiezy.  (3 min)
+  idz szczyt_wiezy.  (3 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> idz parter_wiezy.
+Nie mozesz sie stad dostac na dol. Przejscie jest zablokowane.
+> uzyj lom
+Chwytasz lom i z calej sily odgruzowujesz zapadnie.
+Po chwili ciezkiej pracy przejscie na dol jest wolne!
+> idz parter_wiezy.
+
+========================================
+=== PARTER WIEZY ===
+========================================
+Pokoj oswietlony jedynie przez swiatlo ksiezyca padajace przez samotna
+krate w scianie. Zauwazasz drzwi prowadzace do glownej czesci zamku.
+  [Pozostaly czas: 120 min]
+
+Przejscia:
+  idz kuchnia.  (3 min)
+  idz srodek_wiezy.  (3 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+
+** Zerkniecie na zegarek mowi jasno - masz okolo 2 godziny zanim zamek **
+** zacznie sie budzic. Kazdy ruch kosztuje cenny czas! **
+
+> idz kuchnia.
+
+========================================
+=== KUCHNIA ===
+========================================
+Pomieszczenie, w ktorym jest malo przestrzeni - wszedzie stoja blaty,
+kuchenki i paleniska, a na nich przerozne przybory kuchenne i artykuly
+spozywcze. Zdaje sie, ze o tej nocnej porze nikt nie pracuje w kuchni.
+Slychac natomiast, ze zza drzwi oznaczonych symbolem halabardy
+dobiegaja dzwieki hulanki - straznicy graja w karty.
+Lepiej zeby cie nie uslyszeli...
+  [Pozostaly czas: 117 min]
+
+Przejscia:
+  idz kwatery_sluzby.  (3 min)
+  idz kwatery_strazy.  (3 min)
+  idz parter_wiezy.  (3 min)
+  idz sala_biesiadna.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> przeszukaj.
+
+Przeszukujac kuchnie, znajdujesz nadgryzione przez psy kosci.
+Zabierasz je do ekwipunku.
+
+** Nagle slyszysz kroki! Straznicy z kwatery strazy uslyszeli halas **
+** i ida sprawdzic co sie dzieje! Nie masz czasu uciekac do innego **
+** pokoju - musisz sie ukryc TUTAJ! **
+
+Dostepne akcje:
+  ukryj_w_kotle      - Ukryj sie w kotle
+  ukryj_pod_stolem   - Ukryj sie pod stolem
+  ukryj_w_piecu      - Ukryj sie w piecu
+Lub uzyj: uzyj bomba_dymna
+> ukryj_w_kotle
+Wskakujesz do wielkiego kotla i zamykasz pokrywe!
+Straze wchodza do kuchni, rozgladaja sie, burca cos pod nosem
+i po chwili wychodza. Udalo sie!
+
+Wychodzisz z kotla. Mozesz teraz bezpiecznie przejsc dalej.
+> rozejrzyj
+
+========================================
+=== KUCHNIA ===
+========================================
+Pomieszczenie, w ktorym jest malo przestrzeni - wszedzie stoja blaty,
+kuchenki i paleniska, a na nich przerozne przybory kuchenne i artykuly
+spozywcze. Zdaje sie, ze o tej nocnej porze nikt nie pracuje w kuchni.
+Zza drzwi kwatery strazy dobiega cisza - straznicy najwyrazniej
+sa wciaz zaalarmowani po ostatnim incydencie.
+  [Pozostaly czas: 113 min]
+
+Przejscia:
+  idz kwatery_sluzby.  (3 min)
+  idz parter_wiezy.  (3 min)
+  idz sala_biesiadna.  (3 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> ekwipunek.
+=== EKWIPUNEK ===
+<wpisz nazwe przedmiotu w <> by uzyc>
+  - Lom <lom>
+  - Sztylet <sztylet>
+  - Bomba dymna (jednorazowa) <bomba_dymna>
+  - Swieczka <swieczka>
+  - Nadgryzione kosci <nadgryzione_kosci>
+=================
+> idz kwatery_sluzby.
+
+========================================
+=== KWATERY SLUZBY ===
+========================================
+Zwykly pokoj sluzby z typowym wyposazeniem, ktore pozwala na utrzymanie
+porzadku w calym zamku.
+  [Pozostaly czas: 110 min]
+
+Przejscia:
+  idz dziedziniec.  (3 min)
+  idz kuchnia.  (3 min)
+  idz warsztat.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  ubierz_stroj.       - Ubierz stroj pokojowki (2 min)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> ubierz_stroj.
+Zakladasz stroj pokojowki znaleziony w szafie. Czujesz sie...
+dziwnie. Ale przynajmniej mozesz udawac, ze tu pracujesz,
+gdyby ktos cie zobaczyl.
+> idz warsztat
+
+========================================
+=== WARSZTAT ===
+========================================
+Prosty warsztat, ktorego sluzba uzywa do naprawiania przedmiotow
+codziennego uzytku. Jedna sciana zawiera liczne polki z narzedziami
+takimi jak mlotki, pily czy obcegi. Pod druga sciana znajduja sie
+sprzety do wytwarzania tkanin i znaczna ilosc lnu.
+  [Pozostaly czas: 105 min]
+
+Przejscia:
+  idz kwatery_sluzby.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  plec_line.          - Dokoncz plecenie liny (4 min)
+  naostrz_sztylet.    - Naostrz sztylet (3 min)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> plec_line.
+Siadasz przy krosnach i konczysz plecenie jednej z lin.
+Po chwili ciezkiej pracy trzymasz w rekach solidna line!
+> naostrz_sztylet.
+Bierzesz sztylet i ostrzysz go na kamieniu szlifierskim.
+Po chwili ostrze jest ostre jak brzytwa.
+> idz kwatery_sluzby.
+
+========================================
+=== KWATERY SLUZBY ===
+========================================
+Zwykly pokoj sluzby z typowym wyposazeniem, ktore pozwala na utrzymanie
+porzadku w calym zamku.
+  [Pozostaly czas: 95 min]
+
+Przejscia:
+  idz dziedziniec.  (3 min)
+  idz kuchnia.  (3 min)
+  idz warsztat.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> idz dziedziniec.
+
+========================================
+=== DZIEDZINIEC ===
+========================================
+Dziedziniec zamkowy jest przyozdobiony licznymi krzewami i drzewami.
+Na srodku stoi fontanna. W oddali widac potezna brame zamkowa.
+  [Pozostaly czas: 92 min]
+
+Przejscia:
+  idz kwatery_sluzby.  (3 min)
+  idz sala_biesiadna.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  usiadz_na_lawce.    - Usiadz na lawce (2 min)
+  zobacz_brame.       - Obejrzyj brame zamkowa (2 min)
+  spacer_po_ogrodach. - Przejdz sie po ogrodach (3 min)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> idz sala_biesiadna.
+
+========================================
+=== SALA BIESIADNA ===
+========================================
+Piekne i reprezentatywne pomieszczenie. Podloge pokrywaja drogo wyszywane
+dywany, a na scianach wisza trofea wojenne oraz dziela sztuki. Na srodku
+rozciaga sie dlugi solidny stol pelny resztek po jakiejs hucznej uczcie.
+Nawet resztki sa tak przepelnione przepychem, ze przyciagaja twoj wzrok.
+  [Pozostaly czas: 89 min]
+
+Przejscia:
+  idz biuro_szambelana.  (3 min)
+  idz dziedziniec.  (3 min)
+  idz kuchnia.  (3 min)
+  idz sala_balowa.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  skosztuj_jedzenie.  - Skosztuj jedzenia ze stolu (3 min)
+  usiadz_na_tronie.   - Usiadz na tronie (2 min)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> przeszukaj.
+
+Przygladajac sie uwazniej scianom, dostrzegasz gobeliny z herbem slonca...
+
+** Przeszukiwanie generuje halas! **
+> idz biuro_szambelana.
+
+========================================
+=== BIURO SZAMBELANA ===
+========================================
+Pomieszczenie pelne papierologii z wyznaczona strefa sypialna.
+Po jego obrebie chodzi szlachcic ubrany w szaty nadwornego urzednika.
+Zdaje sie on miec zamkniete oczy i mowic do siebie.
+Czyzby lunatykowal?
+  [Pozostaly czas: 82 min]
+
+Przejscia:
+  idz kwatery_rodziny.  (3 min)
+  idz sala_biesiadna.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> uzyj sztylet.
+Nie masz tego przedmiotu w ekwipunku.
+> ekwipunek.
+=== EKWIPUNEK ===
+<wpisz nazwe przedmiotu w <> by uzyc>
+  - Lom <lom>
+  - Bomba dymna (jednorazowa) <bomba_dymna>
+  - Swieczka <swieczka>
+  - Nadgryzione kosci <nadgryzione_kosci>
+  - Lina <lina>
+  - Ostry sztylet <ostry_sztylet>
+=================
+> uzyj ostry_sztylet.
+Wyciagasz naostrzony sztylet i cichym, precyzyjnym ruchem pozbywasz
+sie szambelana. Ostrze wchodzi jak w maslo. Juz nie stanowi zagrozenia.
+> rozejrzyj.
+
+========================================
+=== BIURO SZAMBELANA ===
+========================================
+Pomieszczenie pelne papierologii z wyznaczona strefa sypialna.
+Szambelan zostal zneutralizowany i nie stanowi juz zagrozenia.
+  [Pozostaly czas: 82 min]
+
+Przejscia:
+  idz kwatery_rodziny.  (3 min)
+  idz sala_biesiadna.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> idz kwatery_rodziny.
+
+========================================
+=== KWATERY RODZINY KSIECEJ ===
+========================================
+Izbe rozswietla lekko lagodne swiatlo ksiezyca widocznego za oknem.
+W powietrzu unosi sie zapach drogich perfum.
+Cisze co jakis czas przerywa dzwiek dobiegajacy z glebi komnaty.
+Tam, zaraz obok zdobnego loza z baldachimem, lypie na ciebie
+para slepii sliniaccych sie psow. Zauwazaja cie i zaczynaja
+cicho warczec. Nie wygladaja na zadowolone...
+  [Pozostaly czas: 79 min]
+
+Przejscia:
+  idz biuro_szambelana.  (3 min)
+  idz sypialnia_ksiecia.  (3 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> uzyj nadgryzione_kosci.
+Szybkim ruchem wyjmujesz kosci spod pazuchy i rzucasz je na podloge.
+Rozwscieczone psy natychmiast traca toba zainteresowanie,
+ze smakiem rzucajac sie na kosci.
+> rozejrzyj.
+
+========================================
+=== KWATERY RODZINY KSIECEJ ===
+========================================
+Izbe rozswietla lekko lagodne swiatlo ksiezyca widocznego za oknem.
+W powietrzu unosi sie zapach drogich perfum.
+Psy sa zajete i nie zwracaja na ciebie uwagi.
+  [Pozostaly czas: 79 min]
+
+Przejscia:
+  idz biuro_szambelana.  (3 min)
+  idz sypialnia_ksiecia.  (3 min)
+Przeszukiwanie:
+  przeszukaj.  (4 min)
+Akcje dodatkowe:
+  (brak)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> idz sypialnia_ksiecia.
+
+========================================
+=== SYPIALNIA KSIECIA ===
+========================================
+Sypialnia ksiecia nie jest cichym miejscem. Z jednej strony odwrocony
+tylem do ciebie stoi ksiaze, ktory z calej sily uderza co chwila
+mieczem w drewniana kukle. Po przeciwnej stronie sali ustawione jest
+jego loze, przy ktorym stoi stolik nocny z kielichem i dzbankiem.
+Jesli nie dasz sie zauwazyc zajetemu ksieciu, to moze nie wzbudzisz
+zadnych podejrzen...
+  [Pozostaly czas: 76 min]
+
+Przejscia:
+  idz astrolabium.  (3 min)
+  idz biuro_ksiecia.  (3 min)
+  idz kwatery_rodziny.  (3 min)
+Akcje dodatkowe:
+  zmierz_sie.         - Zmierz sie z ksieciem (0 min)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> idz astrolabium.
+
+========================================
+=== ASTROLABIUM ===
+========================================
+Pomieszczenie to, w przeciwienstwie do innych w zamku, nie jest zbudowane
+na planie prostokata, lecz jest oparte na okregu. Na scianach wisza liczne
+przyrzady sluzace prawdopodobnie do prowadzenia obliczen i obserwacji
+astronomicznych. W srodkowej czesci pomieszczenia znajduje sie gigantyczny
+model ukladu slonecznego.
+  [Pozostaly czas: 73 min]
+
+Przejscia:
+  idz sypialnia_ksiecia.  (3 min)
+Akcje dodatkowe:
+  zbadaj_merkurego.   - Zbadaj model Merkurego (2 min)
+  zbadaj_wenus.       - Zbadaj model Wenus (2 min)
+  zbadaj_ziemie.      - Zbadaj model Ziemi (2 min)
+  zbadaj_marsa.       - Zbadaj model Marsa (2 min)
+  zbadaj_jowisza.     - Zbadaj model Jowisza (2 min)
+  zbadaj_saturna.     - Zbadaj model Saturna (2 min)
+  zbadaj_urana.       - Zbadaj model Urana (2 min)
+  zbadaj_neptuna.     - Zbadaj model Neptuna (2 min)
+  zbadaj_ksiezyc.     - Zbadaj model Ksiezyca (2 min)
+  zbadaj_slonce.      - Zbadaj model Slonca (2 min)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> zbadaj_saturna.
+Po dokladnej analizie dochodzisz do wniosku, ze jest to jedynie
+duza metalowa kula.
+> zbadaj_merkurego.
+Po dokladnej analizie dochodzisz do wniosku, ze jest to jedynie
+duza metalowa kula.
+> zbadaj_slonce.
+Obmacujesz slonce i zdajesz sobie sprawe, ze nie jest ono idealnie
+gladka kula, lecz posiada na sobie dwa przyciski. Kiedy je klikasz,
+otwiera sie schowek, w ktorym znajduje sie ona - krysztalowa kula!
+
+*** ZNALAZLES KRYSZTALOWA KULE! ***
+
+Blyszczaca sfera mniej wiecej wielkosci zacisniecej piesci mieni sie
+w swietle ksiezyca tysiacem barw. Znalazles wreszcie obiekt swoich
+poszukiwan. Teraz jedyne co pozostalo to wydostanie sie z zamku!
+> ekwipunek.
+=== EKWIPUNEK ===
+<wpisz nazwe przedmiotu w <> by uzyc>
+  - Lom <lom>
+  - Bomba dymna (jednorazowa) <bomba_dymna>
+  - Swieczka <swieczka>
+  - Lina <lina>
+  - Ostry sztylet <ostry_sztylet>
+  - *** Krysztalowa kula ***
+=================
+> rozejrzyj.
+
+========================================
+=== ASTROLABIUM ===
+========================================
+Pomieszczenie to, w przeciwienstwie do innych w zamku, nie jest zbudowane
+na planie prostokata, lecz jest oparte na okregu. Na scianach wisza liczne
+przyrzady sluzace prawdopodobnie do prowadzenia obliczen i obserwacji
+astronomicznych. W srodkowej czesci pomieszczenia znajduje sie gigantyczny
+model ukladu slonecznego.
+  [Pozostaly czas: 67 min]
+
+Przejscia:
+  idz sypialnia_ksiecia.  (3 min)
+Akcje dodatkowe:
+  zbadaj_merkurego.   - Zbadaj model Merkurego (2 min)
+  zbadaj_wenus.       - Zbadaj model Wenus (2 min)
+  zbadaj_ziemie.      - Zbadaj model Ziemi (2 min)
+  zbadaj_marsa.       - Zbadaj model Marsa (2 min)
+  zbadaj_jowisza.     - Zbadaj model Jowisza (2 min)
+  zbadaj_saturna.     - Zbadaj model Saturna (2 min)
+  zbadaj_urana.       - Zbadaj model Urana (2 min)
+  zbadaj_neptuna.     - Zbadaj model Neptuna (2 min)
+  zbadaj_ksiezyc.     - Zbadaj model Ksiezyca (2 min)
+  zbadaj_slonce.      - Zbadaj model Slonca (2 min)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> ekwipunek.
+=== EKWIPUNEK ===
+<wpisz nazwe przedmiotu w <> by uzyc>
+  - Lom <lom>
+  - Bomba dymna (jednorazowa) <bomba_dymna>
+  - Swieczka <swieczka>
+  - Lina <lina>
+  - Ostry sztylet <ostry_sztylet>
+  - *** Krysztalowa kula ***
+=================
+> uzyj lina.
+Mocujesz line przy oknie. Teraz mozesz bezpiecznie zjechac na dol
+i wydostac sie z zamku!
+> rozejrzyj.
+
+========================================
+=== ASTROLABIUM ===
+========================================
+Pomieszczenie to, w przeciwienstwie do innych w zamku, nie jest zbudowane
+na planie prostokata, lecz jest oparte na okregu. Na scianach wisza liczne
+przyrzady sluzace prawdopodobnie do prowadzenia obliczen i obserwacji
+astronomicznych. W srodkowej czesci pomieszczenia znajduje sie gigantyczny
+model ukladu slonecznego.
+Z okna zwisa lina, gotowa do zjazdu na dol.
+  [Pozostaly czas: 67 min]
+
+Przejscia:
+  idz sypialnia_ksiecia.  (3 min)
+  idz wyjscie_z_zamku.  (3 min)
+Akcje dodatkowe:
+  zbadaj_merkurego.   - Zbadaj model Merkurego (2 min)
+  zbadaj_wenus.       - Zbadaj model Wenus (2 min)
+  zbadaj_ziemie.      - Zbadaj model Ziemi (2 min)
+  zbadaj_marsa.       - Zbadaj model Marsa (2 min)
+  zbadaj_jowisza.     - Zbadaj model Jowisza (2 min)
+  zbadaj_saturna.     - Zbadaj model Saturna (2 min)
+  zbadaj_urana.       - Zbadaj model Urana (2 min)
+  zbadaj_neptuna.     - Zbadaj model Neptuna (2 min)
+  zbadaj_ksiezyc.     - Zbadaj model Ksiezyca (2 min)
+  zbadaj_slonce.      - Zbadaj model Slonca (2 min)
+Ekwipunek:
+  ekwipunek.          - Pokaz ekwipunek
+  uzyj <przedmiot>.   - Uzyj przedmiotu (0 min)
+Inne:
+  czas.               - Sprawdz pozostaly czas
+  rozejrzyj.          - Rozejrzyj sie ponownie
+  instrukcje.         - Pokaz instrukcje
+> idz wyjscie_z_zamku.
+
+========================================
+*****************************************************
+*                   WYGRANA!                        *
+*****************************************************
+========================================
+
+Udalo ci sie! Z krysztalowa kula bezpiecznie schowana pod plaszczem
+wymykasz sie z zamku w ciemnosc nocy. Averheim spi, nie wiedzac
+ze wlasnie dokonano jednego z najsmielszych wlaman w historii.
+
+Reginald znika w mroku uliczek, a krysztalowa kula mieni sie
+delikatnie w swietle ostatnich gwiazd. Zlecenie wykonane.
+Czeka cie sowita nagroda.
+
+Pozostaly czas: 64 minut.
+
+Gratulacje! Ukonczyles gre "Krysztalowa Kula"!
+========================================
+
+========================================
+  Gra zakonczyla sie.
+  Wpisz 'restart' aby zagrac ponownie.
+  Wpisz 'quit' aby zakonczyc program.
+========================================
