@@ -8,6 +8,8 @@ To portfolio zawiera najważniejsze wykonane przeze mnie projekty informatyczne 
 
 - Folder `Inżynieria_Uczenia_Maszynowego` zawiera projekt modelu sztucznej inteligencji dobierającego odpowiednie ceny dla proponowanych ofert wynajmu wykonany w języku Python,
 
+- Folder `Paradygmaty_Programowania` zawiera tekstową grę przygodową zaimplementowaną w trzech językach programowania - Haskell, Prolog i Smalltalk reprezentujących programowanie fukncyjne, deklaratywne i obiektowe,
+
 - Folder `Programowanie_Aplikacyjne_oraz_Bazy_Danych_1` zawiera projekt desktopowej gry strategicznej "Habemus Rex". Jest on napisany w języku Java współpracującym z bazą danych MySQL,
 
 - Folder `Programowanie_Obiektowe` zawiera projekt desktopowej gry fabularnej "Szpady i Zwady" napisany w języku C++,
@@ -17,6 +19,10 @@ To portfolio zawiera najważniejsze wykonane przeze mnie projekty informatyczne 
 - Folder `Projekt_Zespołowy_2_Aplikacja_Webowa` zawiera projekt aplikacji webowej do zarzadzania szkołą tańca. Na frontendzie wykorzystuje ReactJS i Typescript, a na backendzie Python z FastAPI. Baza danych to PostgreSQL,
 
 - Folder `Przeszukiwanie_i_Optymalizacja` zawiera projekt implementujący i badający algorytm ewolucyjny w języku Python, który ma za zadanie optymalizację rozmieszczenia sieci optycznej,
+
+- Folder `Przetwarzanie_Języka_Naturalnego` zawiera projekt porównujący trzy podejścia do klasyfikacji tematycznej tekstu: TF-IDF + Linear SVM, fine-tuning distilbert-base-uncased, Llama 3.1 8B Instruct, Llama 3.2 3B Instruct w trybie few-shot oraz QLoRA. Użyte zbiory danych - AG News, BBC News i 20 Newsgroups,
+
+- Folder `Sztuczne_Sieci_Neuronowe` Zawiera miniprojekty skupiające się na analizie i procesowaniu różnych danych za pomocą sztucznych sieci neuronowych,
 
 - Folder `Uczenie_Maszynowe` zawiera projekt implementujący i badający ulepszony algorytm indukcji reguł IRep++ w języku Python,
 
