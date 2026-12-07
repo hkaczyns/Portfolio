@@ -1,0 +1,7 @@
+name: 20newsgroups
+validation_size: 0.10
+remove:
+  - headers
+  - footers
+  - quotes
+test_subset_n: 1000

@@ -1,0 +1,7 @@
+dataset: bbc_news
+model_name: meta-llama/Llama-3.1-8B-Instruct
+k_shot: 1
+load_in_4bit: true
+test_subset_n: 1000
+max_example_chars: 1600
+max_text_chars: 3200

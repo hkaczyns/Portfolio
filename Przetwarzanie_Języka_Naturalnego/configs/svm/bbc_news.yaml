@@ -1,0 +1,5 @@
+dataset: bbc_news
+n_iter: 12
+cv: 3
+remove_stopwords: false
+test_subset_n: 1000

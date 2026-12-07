@@ -1,0 +1,6 @@
+dataset: ag_news
+model_name: meta-llama/Llama-3.1-8B-Instruct
+k_shot: 0
+load_in_4bit: true
+test_subset_n: 1000
+max_text_chars: 3200

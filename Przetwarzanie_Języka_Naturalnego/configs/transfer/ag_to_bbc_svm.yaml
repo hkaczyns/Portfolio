@@ -1,0 +1,7 @@
+source: ag_news
+target: bbc_news
+model: svm
+classes:
+  - business
+  - sport
+  - tech

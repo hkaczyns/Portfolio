@@ -1,0 +1,12 @@
+dataset: 20newsgroups
+model_name: distilbert-base-uncased
+max_length: 512
+learning_rate: 2.0e-5
+batch_size: 8
+eval_batch_size: 8
+num_train_epochs: 2
+warmup_steps: 0.1
+weight_decay: 0.01
+fp16: true
+report_to: none
+test_subset_n: 1000

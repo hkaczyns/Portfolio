@@ -1,0 +1,49 @@
+[project]
+name = "nlp-26l-proj"
+version = "0.1.0"
+description = "Academic NLP project comparing TF-IDF+SVM, DistilBERT, and Llama for topic classification."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=0.30",
+    "datasets>=2.18",
+    "evaluate>=0.4",
+    "joblib>=1.3",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.3",
+    "seaborn>=0.13",
+    "tokenizers>=0.19",
+    "torch>=2.1",
+    "tqdm>=4.66",
+    "transformers>=4.40",
+    "wandb>=0.16",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "jupyter>=1.0",
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+llm = [
+    "bitsandbytes>=0.43",
+    "peft>=0.10",
+    "sentencepiece>=0.2",
+    "trl>=0.8",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu121" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
